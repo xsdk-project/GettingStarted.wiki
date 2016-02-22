@@ -48,5 +48,5 @@ To update the repository and have the Online Webpages at [http://xsdk-getting-st
 Editing the Document Online
 ----------
 
-You can also update the document pages on line at github.com/xsdk-project/GettingStarted by clicking on a page to display it and then selecting the Pencil Icon on the upper right corner of the page. When you save and commit your changes the Online Website will automatically be updated.
+You can also update the document pages on line at http://github.com/xsdk-project/GettingStarted by clicking on a page to display it and then selecting the Pencil Icon on the upper right corner of the page. When you save and commit your changes the Online Website will automatically be updated.
 
