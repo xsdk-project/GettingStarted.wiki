@@ -30,3 +30,23 @@ Editing the Document
 ----------
 
 The root webpage for the document is in index.rst and all other pages are in docs/*.rst. If you edit any of these documents and then run ``make html`` it will update the local documents.
+
+You can add more files in the usual way with
+
+     touch docs/myfile.rst
+     git add docs/myfile.rst
+     edit file
+
+Updating the Repository and Online Webpages
+----------
+
+To update the repository and have the Online Webpages at [http://xsdk-getting-started.readthedocs.org/en/latest](http://xsdk-getting-started.readthedocs.org/en/latest) automatically updated simply push your changes to the repository (the update of the document site may take a minute or two).
+
+     git commit -a
+     git push
+
+Editing the Document Online
+----------
+
+You can also update the document pages on line at github.com/xsdk-project/GettingStarted by clicking on a page to display it and then selecting the Pencil Icon on the upper right corner of the page. When you save and commit your changes the Online Website will automatically be updated.
+
