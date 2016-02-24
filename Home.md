@@ -3,7 +3,7 @@ This document explains how you can contribute to and modify the xSDK Getting Sta
 Current Location of Processed Document
 ----------
 
-[http://xsdk-getting-started.readthedocs.org/en/latest](http://xsdk-getting-started.readthedocs.org/en/latest)
+[http://xsdk-getting-started-guide.readthedocs.org/en/latest](http://xsdk-getting-started-guide.readthedocs.org/en/latest)
 
 Installing Sphinx
 ----------
@@ -40,7 +40,7 @@ You can add more files in the usual way with
 Updating the Repository and Online Webpages
 ----------
 
-To update the repository and have the Online Webpages at [http://xsdk-getting-started.readthedocs.org/en/latest](http://xsdk-getting-started.readthedocs.org/en/latest) be automatically updated, simply push your changes to the repository (the update of the document site may take a minute or two).
+To update the repository and have the Online Webpages at [http://xsdk-getting-started-guide.readthedocs.org/en/latest](http://xsdk-getting-started-guide.readthedocs.org/en/latest) be automatically updated, simply push your changes to the repository (the update of the document site may take a minute or two).
 
      git commit -a
      git push
