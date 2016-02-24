@@ -50,3 +50,6 @@ Editing the Document Online
 
 You can also update the document pages on line at http://github.com/xsdk-project/GettingStarted by clicking on a page to display it and then selecting the Pencil icon on the upper right corner of the page. When you save and commit your changes, the Online Website will automatically be updated.
 
+Wishlist
+----------
+* On the subpackages list have a list that allows expanding and closing each description instead of the static display of all of them
