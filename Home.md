@@ -8,15 +8,15 @@ Current Location of Processed Document
 Installing Sphinx
 ----------
 
-The Getting Started Guide is generated from reStructructuredText files (files ending with .rst) using the Sphinx system. First check if sphinx is already installed on your system by running 
+The Getting Started Guide is generated from reStructructuredText files (files ending with .rst) using the Sphinx system. First check if Sphinx is already installed on your system by running 
 
     sphinx-build -h
 
-If it is not installed try installing with 
+If it is not already installed, try installing with 
 
     pip --install sphinx
 
-If that doesn't work [here](http://www.sphinx-doc.org/en/stable/install.html) are a variety of other ways to install sphinx
+If that doesn't work, [here](http://www.sphinx-doc.org/en/stable/install.html) are a variety of other ways to install Sphinx.
 
 Cloning the Repository and Building the Document
 ----------
@@ -29,7 +29,7 @@ Cloning the Repository and Building the Document
 Editing the Document
 ----------
 
-The root webpage for the document is in index.rst and all other pages are in docs/*.rst. If you edit any of these documents and then run ``make html`` it will update the local documents.
+The root webpage for the document is in index.rst; all other pages are in docs/*.rst. If you edit any of these documents and then run ``make html`` it will update the local documents.
 
 You can add more files in the usual way with
 
@@ -40,7 +40,7 @@ You can add more files in the usual way with
 Updating the Repository and Online Webpages
 ----------
 
-To update the repository and have the Online Webpages at [http://xsdk-getting-started.readthedocs.org/en/latest](http://xsdk-getting-started.readthedocs.org/en/latest) automatically updated simply push your changes to the repository (the update of the document site may take a minute or two).
+To update the repository and have the Online Webpages at [http://xsdk-getting-started.readthedocs.org/en/latest](http://xsdk-getting-started.readthedocs.org/en/latest) be automatically updated, simply push your changes to the repository (the update of the document site may take a minute or two).
 
      git commit -a
      git push
@@ -48,5 +48,5 @@ To update the repository and have the Online Webpages at [http://xsdk-getting-st
 Editing the Document Online
 ----------
 
-You can also update the document pages on line at http://github.com/xsdk-project/GettingStarted by clicking on a page to display it and then selecting the Pencil Icon on the upper right corner of the page. When you save and commit your changes the Online Website will automatically be updated.
+You can also update the document pages on line at http://github.com/xsdk-project/GettingStarted by clicking on a page to display it and then selecting the Pencil icon on the upper right corner of the page. When you save and commit your changes, the Online Website will automatically be updated.
 
